@@ -2,6 +2,8 @@
 
  Professional Website to showcase my projects, and skills.
 
+ **Live Site:** [Eric-Cashman.github.io/personal-website](https://Eric-Cashman.github.io/personal-website)
+
 ## Tech Stack
 Framework: React with Vite
 
